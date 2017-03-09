@@ -3,15 +3,15 @@
 API to create advices for a question:
 
 1. API to get all questions:
->METHOD : POST
->Endpoint : /api/createQuestion
->Headers : Authorization Token <access_token>
->Request: {
+
+METHOD : POST
+Endpoint : /api/createQuestion
+Headers : Authorization Token <access_token>
+Request: {
 	"question": "hey what's up broww oye?",
 	"is_anonymously_asked": false
          }
-
->Response: {
+Response: {
   "message": "Success",
   "result": {
     "question_id": 192,
@@ -25,9 +25,10 @@ API to create advices for a question:
 }
 
 2. API to get all questions:
->METHOD : GET
->Endpoint : /api/getQuestionList
->Response : {
+
+METHOD : GET
+Endpoint : /api/getQuestionList
+Response : {
   "message": "",
   "result": [
     {
@@ -51,9 +52,10 @@ API to create advices for a question:
 }
 
 3. Delete a question:
->METHOD : DELETE
->Endpoint : api/deleteQuestion/<question_id>
->Response : {
+
+METHOD : DELETE
+Endpoint : api/deleteQuestion/<question_id>
+Response : {
   "message": "Successfully deleted",
   "result": "",
   "error": 0
